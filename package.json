@@ -19,7 +19,7 @@
     },
     "dependencies": {
         "csso": "5.0.5",
-        "html-minifier-terser": "7.2.0",
+        "html-minifier-terser": "8.0.0",
         "terser": "5.50.0"
     },
     "devDependencies": {
